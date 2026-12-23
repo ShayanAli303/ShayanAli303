@@ -16,7 +16,7 @@ I like building things small businesses actually use: a website that takes order
 
 - Languages: Python, JavaScript, Java, SQL
 - Frontend: React, HTML, CSS
-- Backend: Django, Node.js, Express
+- Backend: Django, Node.js, Express, REST APIs
 - Databases: SQL, MongoDB (basic)
 - Tools: Git, GitHub, Canva, n8n
 
