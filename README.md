@@ -28,8 +28,6 @@ I like building things small businesses actually use: a website that takes order
 - [ReplyNest Salon Chatbot](https://github.com/ShayanAli303/ReplyNest-Salon-Chatbot): WhatsApp style chatbot that answers salon prices and hours and takes bookings step by step. Live demo: https://replynest-shainat.netlify.app
 - [FlowForge Automation Toolkit](https://github.com/ShayanAli303/FlowForge-Automation-Toolkit): browser based automation tools for small business workflows. Live: https://flowforge-shainat.netlify.app
 - [ThinkPilot AI Task Agent](https://github.com/ShayanAli303/ThinkPilot-AI-Task-Agent): AI agent demo that breaks a goal into tasks and works through them. Live: https://thinkpilot.netlify.app
-- [Ecomon Web](https://github.com/ShayanAli303/Ecomon-Web): 10 page agency website for e-commerce and IT services.
-- [Liberty Goods Co.](https://github.com/ShayanAli303/Liberty-Goods-Co): hand coded e-commerce storefront with shop, product, cart and checkout pages.
 - [PortaCv](https://github.com/ShayanAli303/PortaCv): CV and portfolio builder with templates and PDF download.
 - [Books Data Scraper](https://github.com/ShayanAli303/Books-Data-Scraper): Python scraper with pagination that exports clean CSV data.
 
