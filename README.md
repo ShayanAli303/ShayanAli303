@@ -1,87 +1,46 @@
-<h1 align="center">Hi 👋, I'm Shayan Ali</h1>
+# Shayan Ali
 
-<h3 align="center">
-Software Engineering Student • Python Full Stack Developer • Building scalable web applications and real-world software solutions 🚀
-</h3>
+Final year BS Software Engineering student at SSUET, Karachi, and a web developer building websites, chatbots and business automation through Shainat Solutions.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shayanali303&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+I like building things small businesses actually use: a website that takes orders, a chatbot that answers customers at night, and automation that removes repetitive manual work. My work is demo first, so clients see a working version before the full build.
 
----
+## What I build
 
-## 👨‍💻 About Me
+- Business websites and landing pages with clean, fast, mobile first design
+- E-commerce storefronts and agency websites
+- WhatsApp style booking and support chatbots
+- Business automation with n8n and custom JavaScript tools
+- Dashboards and CRUD web apps with Django and React
 
-- 🎓 Software Engineering student passionate about modern web technologies
-- 💡 Focused on building practical and scalable software projects
-- 🌱 Currently learning and improving in **Django**, **FastAPI**, **Node.js**, and **System Design**
-- ⚡ Interested in Full Stack Development, APIs, Automation, and AI-powered applications
-- 🎯 Goal: Become a professional Full Stack Engineer and build impactful products
+## Tech stack
 
----
+- Languages: Python, JavaScript, Java, SQL
+- Frontend: React, HTML, CSS
+- Backend: Django, Node.js, Express
+- Databases: SQL, MongoDB (basic)
+- Tools: Git, GitHub, Canva, n8n
 
-## 🛠️ Tech Stack
+## Featured projects
 
-### 💻 Languages
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45"/>
-</p>
+- [EcomNLab](https://github.com/ShayanAli303/EcomNLab): React and Vite agency website with animated sections, pricing and service pages. Live: https://ecomnlab.netlify.app
+- [Shainat Solutions Portfolio](https://github.com/ShayanAli303/Shainat-Solutions-Portfolio): agency portfolio with live project demos. Live: https://shainat-solutions.netlify.app
+- [Student Management System](https://github.com/ShayanAli303/Student-Management-System): Django and React app for students, teachers, classes, attendance, exams and grades with role based login.
+- [ReplyNest Salon Chatbot](https://github.com/ShayanAli303/ReplyNest-Salon-Chatbot): WhatsApp style chatbot that answers salon prices and hours and takes bookings step by step. Live demo: https://replynest-shainat.netlify.app
+- [FlowForge Automation Toolkit](https://github.com/ShayanAli303/FlowForge-Automation-Toolkit): browser based automation tools for small business workflows. Live: https://flowforge-shainat.netlify.app
+- [ThinkPilot AI Task Agent](https://github.com/ShayanAli303/ThinkPilot-AI-Task-Agent): AI agent demo that breaks a goal into tasks and works through them. Live: https://thinkpilot.netlify.app
+- [Ecomon Web](https://github.com/ShayanAli303/Ecomon-Web): 10 page agency website for e-commerce and IT services.
+- [Liberty Goods Co.](https://github.com/ShayanAli303/Liberty-Goods-Co): hand coded e-commerce storefront with shop, product, cart and checkout pages.
+- [PortaCv](https://github.com/ShayanAli303/PortaCv): CV and portfolio builder with templates and PDF download.
+- [Books Data Scraper](https://github.com/ShayanAli303/Books-Data-Scraper): Python scraper with pagination that exports clean CSV data.
 
-### ⚙️ Frameworks & Libraries
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="45" height="45"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" width="45" height="45"/>
-</p>
+## Currently
 
-### 🗄️ Databases
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" height="45"/>
-</p>
+- Preparing for Google Summer of Code 2027 and starting open source contributions in Python and JavaScript projects
+- Building my final year project, LabVerse, a lab management and coding practice platform (private until the final viva)
+- Open to junior web developer, QA and technical support roles, and freelance website or chatbot projects
 
-### 🧰 Tools & Technologies
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45"/>
-</p>
+## Contact
 
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/shayan-ali-se" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40"/>
-  </a>
-
-  <a href="https://instagram.com/shayan_ali303" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40" height="40"/>
-  </a>
-
-  <a href="mailto:alishayan111sa@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" width="40" height="40"/>
-  </a>
-</p>
-
----
-
-## 📌 Current Focus
-
-- Building full stack applications using Django + React
-- Learning backend architecture and scalable APIs
-- Improving problem solving and software engineering skills
-- Creating projects that solve real-world problems
-
----
-
-<p align="center">
-  <b>“Build with consistency. Improve with discipline.”</b> 🚀
-</p>
+- Portfolio: https://shainat-solutions.netlify.app
+- LinkedIn: https://www.linkedin.com/in/shayan-ali-se
+- GitHub: https://github.com/ShayanAli303
